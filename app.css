@@ -1,0 +1,15 @@
+@font-face{font-family:Yeseva;src:url(yeseva.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:#06261f;color:#fdf8ec;font:17px/1.45 -apple-system,system-ui,sans-serif;-webkit-user-select:none;user-select:none}
+#stage{position:fixed;inset:0;overflow:hidden;touch-action:none}
+#stage video,#stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#stage video{object-fit:cover}
+#intro{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:24px 24px calc(32px + env(safe-area-inset-bottom));background:linear-gradient(#06261f,#14614a)}
+#intro[hidden],#hint[hidden],button[hidden]{display:none}
+h1{font:400 clamp(44px,14vw,76px)/1 Yeseva,Georgia,serif;text-wrap:balance;margin-bottom:4px}
+#msg{max-width:34ch;margin-bottom:12px}
+button{font:600 17px/1 -apple-system,system-ui,sans-serif;min-height:54px;max-width:420px;border:0;border-radius:14px;background:#c9283a;color:#fff;padding:0 20px;touch-action:manipulation}
+button:active{background:#a81d2d}button.alt{background:none;box-shadow:inset 0 0 0 1.5px #fdf8ec80}
+button:focus-visible{outline:3px solid #ffe29a;outline-offset:3px}
+#hint{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:calc(100% - 40px);padding:12px 18px;border-radius:14px;background:#06261fd9;text-align:center}
+#snd{position:fixed;top:calc(12px + env(safe-area-inset-top));right:14px;min-height:44px;font-size:15px;padding:0 14px;background:#06261fd9}
